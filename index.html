@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Iron District | Premium Fitness Demo</title>
+  <meta name="description" content="Premium gym website demo built for memberships, personal training, transformations, and fast booking." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body id="top">
+  <!-- PREMIUM UPGRADE 1: cursor glow adds movement/depth -->
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <div class="page-noise" aria-hidden="true"></div>
+
+  <header class="nav" id="nav">
+    <a class="brand" href="#top"><span>ID</span>Iron District</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu">Menu</button>
+    <nav class="nav-links" id="navLinks">
+      <a href="#services">Services</a>
+      <a href="#work">Results</a>
+      <a href="#transformations">Transformations</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#booking" class="nav-cta">Book Now</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-bg"></div>
+      <div class="noise"></div>
+
+      <div class="hero-content reveal">
+        <p class="eyebrow">Performance training studio</p>
+        <h1>Train harder in a gym that looks as serious as your goals.</h1>
+        <p class="subhead">A bold fitness demo built to sell memberships, training packages, transformation results, and community.</p>
+        <div class="hero-actions">
+          <a class="btn primary magnetic" href="#booking">Start Training</a>
+          <a class="btn ghost magnetic" href="#work">View Experience</a>
+        </div>
+        <div class="proof-row">
+          <span>★★★★★ 4.9 rating</span>
+          <span>Beginner-friendly programs</span>
+          <span>Mobile-first booking</span>
+        </div>
+      </div>
+
+      <!-- PREMIUM UPGRADE 2: animated counter proof -->
+      <div class="floating-card reveal" data-delay="1">
+        <strong><span data-count="900">0</span>+</strong>
+        <p>members trained</p>
+      </div>
+    </section>
+
+    <section class="logos reveal">
+      <span>Trusted by locals</span>
+      <span>Fast booking</span>
+      <span>Premium experience</span>
+      <span>Conversion-focused</span>
+    </section>
+
+    <section id="services" class="section">
+      <div class="section-head reveal">
+        <div>
+          <p class="eyebrow">Services</p>
+          <h2>Turn motivation into memberships.</h2>
+        </div>
+        <p>Fitness sites need energy, proof, transformation, and simple sign-up flow.</p>
+      </div>
+
+      <div class="cards">
+        <article class="card reveal" data-delay="1">
+          <div class="card-num">01</div>
+          <h3>Strength Training</h3>
+          <p>Programs for muscle, power, and better movement.</p>
+          <a href="#booking">Reserve →</a>
+        </article>
+
+        <article class="card reveal" data-delay="2">
+          <div class="card-num">02</div>
+          <h3>1:1 Coaching</h3>
+          <p>Personalized plans, progress tracking, and accountability.</p>
+          <a href="#booking">Reserve →</a>
+        </article>
+
+        <article class="card reveal" data-delay="3">
+          <div class="card-num">03</div>
+          <h3>Athletic Conditioning</h3>
+          <p>Explosive workouts for speed, stamina, and confidence.</p>
+          <a href="#booking">Reserve →</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="work" class="split section dark">
+      <div class="reveal">
+        <p class="eyebrow">The Result</p>
+        <h2>A gym site should make action feel urgent.</h2>
+        <p>This demo uses bold type, dark sections, transformation messaging, sticky CTA, smooth reveals, animated proof, and high-converting fitness sections.</p>
+        <div class="mini-stats">
+          <div><strong>30d</strong><span>starter challenge</span></div>
+          <div><strong>7am</strong><span>early sessions</span></div>
+          <div><strong><span data-count="96">0</span>%</strong><span>mobile ready</span></div>
+        </div>
+      </div>
+
+      <div class="image-stack reveal">
+        <img src="https://images.unsplash.com/photo-1517963879433-6ad2b056d712?auto=format&fit=crop&w=1200&q=80" alt="Group training workout">
+        <img src="https://images.unsplash.com/photo-1599058917212-d750089bc07e?auto=format&fit=crop&w=1200&q=80" alt="Gym strength training">
+      </div>
+    </section>
+
+    <!-- PREMIUM UPGRADE 3: transformation section sells results -->
+    <section id="transformations" class="section transformations">
+      <div class="section-head reveal">
+        <div>
+          <p class="eyebrow">Transformations</p>
+          <h2>Sell the outcome, not just the workout.</h2>
+        </div>
+        <p>People join gyms because they want confidence, strength, discipline, energy, and visible progress.</p>
+      </div>
+
+      <div class="transformation-grid">
+        <article class="transformation-card reveal" data-delay="1">
+          <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=900&q=80" alt="Athlete training">
+          <div>
+            <span>Beginner Plan</span>
+            <h3>Build consistency</h3>
+            <p>Simple structure for people who want to start without feeling lost.</p>
+          </div>
+        </article>
+
+        <article class="transformation-card reveal" data-delay="2">
+          <img src="https://images.unsplash.com/photo-1605296867304-46d5465a13f1?auto=format&fit=crop&w=900&q=80" alt="Strength workout">
+          <div>
+            <span>Strength Plan</span>
+            <h3>Get stronger weekly</h3>
+            <p>Progressive workouts, coaching, and tracked improvements.</p>
+          </div>
+        </article>
+
+        <article class="transformation-card reveal" data-delay="3">
+          <img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?auto=format&fit=crop&w=900&q=80" alt="Fitness coaching">
+          <div>
+            <span>Coaching</span>
+            <h3>Stay accountable</h3>
+            <p>Clear support so members do not quit after the first week.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- PREMIUM UPGRADE 4: process section makes booking feel simple -->
+    <section class="section process">
+      <div class="section-head reveal">
+        <div>
+          <p class="eyebrow">How It Works</p>
+          <h2>Make the next step obvious.</h2>
+        </div>
+        <p>Confused visitors leave. Clear steps help visitors feel safe enough to book.</p>
+      </div>
+
+      <div class="process-grid">
+        <article class="process-card reveal" data-delay="1">
+          <span>01</span>
+          <h3>Choose a goal</h3>
+          <p>Strength, fat loss, athletic training, confidence, or general fitness.</p>
+        </article>
+        <article class="process-card reveal" data-delay="2">
+          <span>02</span>
+          <h3>Book a consult</h3>
+          <p>The gym learns your schedule, experience level, and ideal training style.</p>
+        </article>
+        <article class="process-card reveal" data-delay="3">
+          <span>03</span>
+          <h3>Start the plan</h3>
+          <p>Members get structure, coaching, tracking, and momentum.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- PREMIUM UPGRADE 5: pricing cards make the demo feel complete -->
+    <section id="pricing" class="section pricing">
+      <div class="section-head reveal">
+        <div>
+          <p class="eyebrow">Memberships</p>
+          <h2>Packages that feel easy to compare.</h2>
+        </div>
+        <p>Pricing cards are strong for gym demos because owners care about selling memberships.</p>
+      </div>
+
+      <div class="pricing-grid">
+        <article class="price-card reveal" data-delay="1">
+          <p>Starter</p>
+          <h3>$79<span>/mo</span></h3>
+          <ul>
+            <li>Open gym access</li>
+            <li>Beginner workout plan</li>
+            <li>Progress tracking</li>
+          </ul>
+          <a class="btn ghost-dark" href="#booking">Start Starter</a>
+        </article>
+
+        <article class="price-card featured reveal" data-delay="2">
+          <p>Coaching</p>
+          <h3>$189<span>/mo</span></h3>
+          <ul>
+            <li>2 coaching sessions weekly</li>
+            <li>Custom training plan</li>
+            <li>Weekly accountability</li>
+          </ul>
+          <a class="btn primary" href="#booking">Most Popular</a>
+        </article>
+
+        <article class="price-card reveal" data-delay="3">
+          <p>Elite</p>
+          <h3>$349<span>/mo</span></h3>
+          <ul>
+            <li>1:1 personal training</li>
+            <li>Nutrition guidance</li>
+            <li>Priority scheduling</li>
+          </ul>
+          <a class="btn ghost-dark" href="#booking">Start Elite</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="reviews" class="section">
+      <div class="section-head reveal">
+        <div>
+          <p class="eyebrow">Reviews</p>
+          <h2>Built to create trust before they ever walk in.</h2>
+        </div>
+      </div>
+
+      <div class="reviews">
+        <blockquote class="reveal" data-delay="1">“The site feels expensive, clean, and makes booking obvious. Exactly what a modern gym brand needs.”<span>— Demo Client</span></blockquote>
+        <blockquote class="reveal" data-delay="2">“The mobile layout is smooth. This looks like a real premium business, not a template.”<span>— Local Customer</span></blockquote>
+      </div>
+    </section>
+
+    <!-- PREMIUM UPGRADE 6: FAQ accordion handles objections -->
+    <section class="section faq-section">
+      <div class="section-head reveal">
+        <div>
+          <p class="eyebrow">Questions</p>
+          <h2>Answer objections before they stop the sale.</h2>
+        </div>
+        <p>FAQs make the website feel more professional and remove fear from new members.</p>
+      </div>
+
+      <div class="faq-list">
+        <article class="faq-item reveal">
+          <button class="faq-question" type="button">Do I need experience to start?<span>+</span></button>
+          <div class="faq-answer"><p>No. Beginner-friendly programs are built to help new members start safely and confidently.</p></div>
+        </article>
+        <article class="faq-item reveal">
+          <button class="faq-question" type="button">Can I book personal training?<span>+</span></button>
+          <div class="faq-answer"><p>Yes. The site can connect directly to Calendly, Square, Mindbody, Trainerize, or another gym booking system.</p></div>
+        </article>
+        <article class="faq-item reveal">
+          <button class="faq-question" type="button">Is this mobile friendly?<span>+</span></button>
+          <div class="faq-answer"><p>Yes. The layout has mobile navigation, sticky booking, responsive grids, and phone-first calls to action.</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="booking" class="booking section reveal">
+      <p class="eyebrow">Limited Slots</p>
+      <h2>Stop waiting to feel ready.</h2>
+      <p>Start with a simple plan and build real momentum.</p>
+      <a class="btn primary magnetic" href="mailto:hello@example.com">Request Appointment</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="brand" href="#top"><span>ID</span>Iron District</a>
+    <p>Premium gym website demo built to sell memberships, coaching, and transformation results.</p>
+  </footer>
+
+  <a class="sticky-cta" href="#booking">⚡ Start Training</a>
+  <a class="back-top" id="backTop" href="#top" aria-label="Back to top">↑</a>
+
+  <script src="script.js"></script>
+</body>
+</html>
